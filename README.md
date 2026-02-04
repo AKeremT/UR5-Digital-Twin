@@ -2,8 +2,6 @@
 
 A complete Digital Twin simulation of a UR5 robot arm controlled by natural language commands via a local Large Language Model (LLM). This project bridges **ROS 2 Humble** (backend physics & motion planning) with **Unity** (high-fidelity visualization) and uses **Llama 3.2** (via LM Studio) to interpret user commands like *"Pick up the blue ball and put it in the red box."*
 
-![Project Banner](https://via.placeholder.com/1000x400?text=Unity+ROS2+Digital+Twin+Simulation)
-
 ![unknown_2026 02 02-20 59_clip_1_1](https://github.com/user-attachments/assets/fa90dc70-bd2c-4cf9-b004-ffffdba256f5)
 
 ---
