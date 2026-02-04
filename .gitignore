@@ -1,0 +1,63 @@
+# -------------------
+# UNITY GEREKSİZLERİ
+# -------------------
+# Unity'nin her açılışta yeniden oluşturduğu geçici klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Unity otomatik oluşturulan Visual Studio dosyaları
+/*.csproj
+/*.unityproj
+/*.sln
+/*.suo
+/*.tmp
+/*.user
+/*.userprefs
+/*.pidb
+/*.booproj
+/*.svd
+/*.pdb
+/*.opendb
+/*.VC.db
+
+# -------------------
+# ROS 2 BUILD ARTIKLARI
+# -------------------
+# colcon build komutuyla oluşan klasörler (Her pc'de yeniden üretilmeli)
+build/
+install/
+log/
+.colcon/
+
+# -------------------
+# PYTHON & SANAL ORTAM
+# -------------------
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.pytest_cache/
+.coverage
+
+# -------------------
+# DOCKER & GÜVENLİK
+# -------------------
+# .env dosyasını her ihtimale karşı gizli tutuyoruz (İleride API Key eklersen diye)
+.env
+.dockerignore
+
+# -------------------
+# İŞLETİM SİSTEMİ & EDİTÖR
+# -------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
