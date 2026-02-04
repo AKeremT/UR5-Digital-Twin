@@ -4,7 +4,7 @@ A complete Digital Twin simulation of a UR5 robot arm controlled by natural lang
 
 ![Project Banner](https://via.placeholder.com/1000x400?text=Unity+ROS2+Digital+Twin+Simulation)
 
-*(Note: Replace this link with an actual screenshot of your Unity scene)*
+![unknown_2026 02 02-20 59_clip_1_1](https://github.com/user-attachments/assets/fa90dc70-bd2c-4cf9-b004-ffffdba256f5)
 
 ---
 
